@@ -7,7 +7,7 @@ services:
       MYSQL_PASSWORD: syntra
       MYSQL_ROOT_PASSWORD: syntra-root
     ports:
-      - "3306:3306"
+      - "3308:3306"
     healthcheck:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-usyntra", "-psyntra"]
       interval: 5s

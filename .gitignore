@@ -6,3 +6,7 @@ uploads/
 node_modules/
 dist/
 .env.local
+.env.prod
+*.tfstate
+*.tfstate.*
+.terraform/
